@@ -21,4 +21,5 @@ This file is used by **DMI students** to practice creating a Pull Request (PR).
 - **Full Name** — Group <Group Name/Number>
 
 <!-- Add your entry below this line -->
-
+Pravin Mishra — Group 1
+Danny Sombe — Group DevOps Cloud
